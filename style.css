@@ -1,0 +1,50 @@
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fffaf0;
+  color: #333;
+}
+
+header {
+  background: peru;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+
+.course-list {
+  padding: 2rem;
+}
+
+.course-card {
+  background: #f0f0f0;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+
+.course-card a {
+  background: green;
+  color: white;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.video-section {
+  padding: 2rem;
+}
+
+.progress {
+  padding: 2rem;
+  background: #ecf0f1;
+  text-align: center;
+}

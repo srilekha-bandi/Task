@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>E-Learning Platform</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      #html,
+      #js {
+        display: none;
+        padding: 20px;
+        background-color: palevioletred;
+      }
+      .course-list,
+      .progress {
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>E-Learn Hub</h1>
+      <nav>
+        <a href="index.html">Home</a>
+      </nav>
+    </header>
+
+    <section class="course-list">
+      <h2>Available Courses</h2>
+      <div class="course-card">
+        <h3>HTML & CSS</h3>
+        <p>Learn the basics of web design and styling.</p>
+        <a href="#" onclick="showCourse('html')">Start Course</a>
+      </div>
+      <div class="course-card">
+        <h3>JavaScript Essentials</h3>
+        <p>Interactive coding made easy!</p>
+        <a href="#" onclick="showCourse('js')">Start Course</a>
+      </div>
+    </section>
+
+    <!-- HTML Course Section -->
+    <div id="html">
+      <header>
+        <h1>Course: HTML & CSS</h1>
+        <nav>
+          <a href="#" onclick="hideCourses()">Back to Courses</a>
+        </nav>
+      </header>
+      <section class="video-section">
+        <h2>Lesson 1: Introduction</h2>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/f7ypRyxw6Yw?si=vE1nKwHmoudnAzmO"
+          title="YouTube video player"
+          frameborder="0"
+          allowfullscreen
+        ></iframe>
+      </section>
+    </div>
+
+    <!-- JavaScript Course Section -->
+    <div id="js">
+      <header>
+        <h1>Course: JavaScript Essentials</h1>
+        <nav>
+          <a href="#" onclick="hideCourses()">Back to Courses</a>
+        </nav>
+      </header>
+      <section class="video-section">
+        <h2>Lesson 1: Introduction</h2>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/xwKbtUP87Dk?si=rstoKl4PvBkLYplL"
+          title="YouTube video player"
+          frameborder="0"
+          allowfullscreen
+        ></iframe>
+      </section>
+    </div>
+
+    <section class="progress">
+      <h3>Progress</h3>
+      <progress value="40" max="100"></progress>
+      <p>40% Completed</p>
+    </section>
+
+    <script>
+      function showCourse(courseId) {
+        // Hide all course sections first
+        document.getElementById("html").style.display = "none";
+        document.getElementById("js").style.display = "none";
+
+        // Show the selected course
+        document.getElementById(courseId).style.display = "block";
+        window.scrollTo(0, document.getElementById(courseId).offsetTop);
+      }
+
+      function hideCourses() {
+        document.getElementById("html").style.display = "none";
+        document.getElementById("js").style.display = "none";
+      }
+    </script>
+  </body>
+</html>
